@@ -179,9 +179,9 @@ impl pallet_uniques::Config for Runtime {
     type WeightInfo = pallet_uniques::weights::SubstrateWeight<Runtime>;
 }
 
-impl pallet_nft_hierarchy::Config for Runtime {
+impl pallet_hierarchy::Config for Runtime {
     type RuntimeEvent = RuntimeEvent;
-    type WeightInfo = pallet_nft_hierarchy::weights::SubstrateWeight<Runtime>;
+    type WeightInfo = pallet_hierarchy::weights::SubstrateWeight<Runtime>;
     type CollectionId = u32;
     type ItemId = u128;
     type StringLimit = ConstU32<128>;

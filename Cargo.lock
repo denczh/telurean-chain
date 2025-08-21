@@ -5906,22 +5906,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "pallet-nft-attributes"
-version = "0.1.0-dev"
-dependencies = [
- "frame-benchmarking",
- "frame-support",
- "frame-system",
- "pallet-uniques",
- "parity-scale-codec",
- "scale-info",
- "sp-core",
- "sp-io",
- "sp-runtime",
-]
-
-[[package]]
-name = "pallet-nft-hierarchy"
+name = "pallet-hierarchy"
 version = "0.1.0-dev"
 dependencies = [
  "frame-benchmarking",
@@ -5935,6 +5920,21 @@ dependencies = [
  "sp-io",
  "sp-runtime",
  "sp-std",
+]
+
+[[package]]
+name = "pallet-nft-attributes"
+version = "0.1.0-dev"
+dependencies = [
+ "frame-benchmarking",
+ "frame-support",
+ "frame-system",
+ "pallet-uniques",
+ "parity-scale-codec",
+ "scale-info",
+ "sp-core",
+ "sp-io",
+ "sp-runtime",
 ]
 
 [[package]]
@@ -10742,8 +10742,8 @@ dependencies = [
  "pallet-aura",
  "pallet-balances",
  "pallet-grandpa",
+ "pallet-hierarchy",
  "pallet-nft-attributes",
- "pallet-nft-hierarchy",
  "pallet-sudo",
  "pallet-timestamp",
  "pallet-transaction-payment",

@@ -94,16 +94,16 @@
         {
             "type": "lldb",
             "request": "launch",
-            "name": "Debug unit tests in library 'pallet_nft_hierarchy'",
+            "name": "Debug unit tests in library 'pallet_hierarchy'",
             "cargo": {
                 "args": [
                     "test",
                     "--no-run",
                     "--lib",
-                    "--package=pallet-nft-hierarchy"
+                    "--package=pallet-hierarchy"
                 ],
                 "filter": {
-                    "name": "pallet_nft_hierarchy",
+                    "name": "pallet_hierarchy",
                     "kind": "lib"
                 }
             },

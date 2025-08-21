@@ -1,4 +1,4 @@
-use crate as pallet_nft_hierarchy;
+use crate as pallet_hierarchy;
 use frame_support::{
     derive_impl, parameter_types,
     traits::{ConstU32, VariantCountOf},
@@ -35,7 +35,7 @@ mod runtime {
     pub type Uniques = pallet_uniques::Pallet<Test>;
 
     #[runtime::pallet_index(3)]
-    pub type NftHierarchy = pallet_nft_hierarchy::Pallet<Test>;
+    pub type NftHierarchy = pallet_hierarchy::Pallet<Test>;
 }
 
 // frame_system
@@ -99,21 +99,21 @@ impl pallet_uniques::Config for Test {
     type WeightInfo = pallet_uniques::weights::SubstrateWeight<Test>;
 }
 
-// pallet_nft_hierarchy
+// pallet_hierarchy
 parameter_types! {
     pub const StringLimit: u32 = 128;
     pub const TypeLimit: u32 = 100;
     pub const MaxRelationshipsPerQuery: u32 = 10;
 }
 
-impl pallet_nft_hierarchy::Config for Test {
+impl pallet_hierarchy::Config for Test {
     type RuntimeEvent = RuntimeEvent;
     type CollectionId = u32;
     type ItemId = u128;
     type StringLimit = StringLimit;
     type TypeLimit = TypeLimit;
     type MaxAssetsPerTransaction = MaxRelationshipsPerQuery;
-    type WeightInfo = pallet_nft_hierarchy::weights::SubstrateWeight<Test>;
+    type WeightInfo = pallet_hierarchy::weights::SubstrateWeight<Test>;
 }
 
 // Build genesis storage according to the mock runtime.

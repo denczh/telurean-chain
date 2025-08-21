@@ -229,7 +229,7 @@ mod runtime {
     pub type Uniques = pallet_uniques;
 
     #[runtime::pallet_index(8)]
-    pub type NftHierarchy = pallet_nft_hierarchy;
+    pub type NftHierarchy = pallet_hierarchy;
 
     #[runtime::pallet_index(9)]
     pub type NftAttributes = pallet_nft_attributes;

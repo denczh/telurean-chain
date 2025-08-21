@@ -25,7 +25,7 @@ frame-try-runtime = { optional = true, workspace = true }
 pallet-aura.workspace = true
 pallet-balances.workspace = true
 pallet-grandpa.workspace = true
-pallet-nft-hierarchy.workspace = true
+pallet-hierarchy.workspace = true
 pallet-nft-attributes.workspace = true
 pallet-sudo.workspace = true
 pallet-timestamp.workspace = true
@@ -67,7 +67,7 @@ std = [
 	"pallet-aura/std",
 	"pallet-balances/std",
 	"pallet-grandpa/std",
-    "pallet-nft-hierarchy/std",
+    "pallet-hierarchy/std",
     "pallet-nft-attributes/std",
 	"pallet-sudo/std",
 	"pallet-timestamp/std",
@@ -104,7 +104,7 @@ runtime-benchmarks = [
 	"pallet-timestamp/runtime-benchmarks",
 	"pallet-transaction-payment/runtime-benchmarks",
 	"pallet-nft-attributes/runtime-benchmarks",
-	"pallet-nft-hierarchy/runtime-benchmarks",
+	"pallet-hierarchy/runtime-benchmarks",
 	"sp-runtime/runtime-benchmarks",
 ]
 
@@ -120,7 +120,7 @@ try-runtime = [
 	"pallet-timestamp/try-runtime",
 	"pallet-transaction-payment/try-runtime",
 	"pallet-nft-attributes/try-runtime",
-	"pallet-nft-hierarchy/try-runtime",
+	"pallet-hierarchy/try-runtime",
 	"sp-runtime/try-runtime",
 ]
 
