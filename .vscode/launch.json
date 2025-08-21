@@ -75,16 +75,16 @@
         {
             "type": "lldb",
             "request": "launch",
-            "name": "Debug unit tests in library 'pallet_nft_attributes'",
+            "name": "Debug unit tests in library 'pallet_attributes'",
             "cargo": {
                 "args": [
                     "test",
                     "--no-run",
                     "--lib",
-                    "--package=pallet-nft-attributes"
+                    "--package=pallet-attributes"
                 ],
                 "filter": {
-                    "name": "pallet_nft_attributes",
+                    "name": "pallet_attributes",
                     "kind": "lib"
                 }
             },

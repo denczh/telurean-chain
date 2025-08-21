@@ -8,7 +8,7 @@ edition = "2021"
 [workspace]
 members = [
     "node",
-    "pallets/nft-attributes",
+    "pallets/attributes",
     "pallets/hierarchy",
     "runtime",
 ]
@@ -75,7 +75,7 @@ sp-transaction-pool = { version = "36.0.0", default-features = false }
 sp-version = { version = "39.0.0", default-features = false }
 substrate-wasm-builder = { version = "26.0.1", default-features = false }
 pallet-hierarchy = { version = "0.1.0-dev", default-features = false, path = "pallets/hierarchy"}
-pallet-nft-attributes = { version = "0.1.0-dev", default-features = false, path = "pallets/nft-attributes"}
+pallet-attributes = { version = "0.1.0-dev", default-features = false, path = "pallets/attributes"}
 
 [profile.release]
 opt-level = 3

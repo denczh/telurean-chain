@@ -189,9 +189,9 @@ impl pallet_hierarchy::Config for Runtime {
     type MaxAssetsPerTransaction = ConstU32<10>;
 }
 
-impl pallet_nft_attributes::Config for Runtime {
+impl pallet_attributes::Config for Runtime {
     type RuntimeEvent = RuntimeEvent;
-    type WeightInfo = pallet_nft_attributes::weights::SubstrateWeight<Runtime>;
+    type WeightInfo = pallet_attributes::weights::SubstrateWeight<Runtime>;
     type KeyLimit = ConstU32<64>;
     type ValueLimit = ConstU32<256>;
     type AttributeLimit = ConstU32<10>;

@@ -1,5 +1,5 @@
 [package]
-name = "pallet-nft-attributes"
+name = "pallet-attributes"
 description = "Management of NFT attributes."
 version = "0.1.0-dev"
 license = "Unlicense"

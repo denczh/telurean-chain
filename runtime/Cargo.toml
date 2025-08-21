@@ -26,7 +26,7 @@ pallet-aura.workspace = true
 pallet-balances.workspace = true
 pallet-grandpa.workspace = true
 pallet-hierarchy.workspace = true
-pallet-nft-attributes.workspace = true
+pallet-attributes.workspace = true
 pallet-sudo.workspace = true
 pallet-timestamp.workspace = true
 pallet-transaction-payment-rpc-runtime-api.workspace = true
@@ -68,7 +68,7 @@ std = [
 	"pallet-balances/std",
 	"pallet-grandpa/std",
     "pallet-hierarchy/std",
-    "pallet-nft-attributes/std",
+    "pallet-attributes/std",
 	"pallet-sudo/std",
 	"pallet-timestamp/std",
 	"pallet-transaction-payment-rpc-runtime-api/std",
@@ -103,7 +103,7 @@ runtime-benchmarks = [
 	"pallet-sudo/runtime-benchmarks",
 	"pallet-timestamp/runtime-benchmarks",
 	"pallet-transaction-payment/runtime-benchmarks",
-	"pallet-nft-attributes/runtime-benchmarks",
+	"pallet-attributes/runtime-benchmarks",
 	"pallet-hierarchy/runtime-benchmarks",
 	"sp-runtime/runtime-benchmarks",
 ]
@@ -119,7 +119,7 @@ try-runtime = [
 	"pallet-sudo/try-runtime",
 	"pallet-timestamp/try-runtime",
 	"pallet-transaction-payment/try-runtime",
-	"pallet-nft-attributes/try-runtime",
+	"pallet-attributes/try-runtime",
 	"pallet-hierarchy/try-runtime",
 	"sp-runtime/try-runtime",
 ]

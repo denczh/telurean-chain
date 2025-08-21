@@ -30,6 +30,6 @@ frame_benchmarking::define_benchmarks!(
     [pallet_balances, Balances]
     [pallet_timestamp, Timestamp]
     [pallet_sudo, Sudo]
-    [pallet_nft_attributes, NftAttributes]
+    [pallet_attributes, NftAttributes]
     [pallet_hierarchy, NftHierarchy]
 );

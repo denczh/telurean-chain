@@ -232,5 +232,5 @@ mod runtime {
     pub type NftHierarchy = pallet_hierarchy;
 
     #[runtime::pallet_index(9)]
-    pub type NftAttributes = pallet_nft_attributes;
+    pub type NftAttributes = pallet_attributes;
 }
