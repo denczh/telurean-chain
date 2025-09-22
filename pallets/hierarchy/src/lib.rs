@@ -99,7 +99,6 @@ pub mod pallet {
     //   · CharacterBadges ━━━━━ Possibly for a future pallet Audit. 
     //   · CarrierItems
     //   · ContainerContents
-    //   · AggregateParts
     //   · PlaceAdjacents ━━━━━━ Possibly for a future pallet Cartography.
     //   · PaginatedGeneric
     //   · BoundedGeneric
